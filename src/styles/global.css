@@ -1,0 +1,26 @@
+@import "./variables.css";
+@import "./navbar.css";
+@import "./hero.css";
+@import "./about.css";
+@import "./skills.css";
+@import "./projects.css";
+@import "./education.css";
+@import "./certifications.css";
+@import "./achievements.css";
+@import "./contact.css";
+@import "./footer.css";
+@import "./animations.css";
+@import "./responsive.css";
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+background:var(--bg);
+color:var(--text);
+font-family:Inter,Arial,sans-serif;
+line-height:1.6;
+text-rendering:optimizeLegibility;
+-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}

@@ -1,0 +1,42 @@
+.scroll-progress{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:linear-gradient(90deg,#2563eb,#9333ea);
+z-index:5000;
+transition:width .15s linear;
+}
+
+.back-top{
+position:fixed;
+right:25px;
+bottom:100px;
+width:56px;
+height:56px;
+border:none;
+border-radius:50%;
+background:#2563eb;
+color:#fff;
+cursor:pointer;
+font-size:22px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.project-card{
+transition:transform .3s,box-shadow .3s;
+}
+
+.project-card:hover{
+transform:translateY(-12px) scale(1.02);
+box-shadow:0 25px 45px rgba(37,99,235,.25);
+}
+
+.skill-card{
+animation:fadeUp .7s ease both;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}

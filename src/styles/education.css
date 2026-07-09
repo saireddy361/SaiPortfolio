@@ -1,0 +1,35 @@
+.education{
+
+padding:120px 10%;
+
+}
+
+.timeline{
+
+display:flex;
+
+flex-direction:column;
+
+gap:30px;
+
+}
+
+.timeline-card{
+
+padding:30px;
+
+border-left:5px solid #2563eb;
+
+background:rgba(255,255,255,.05);
+
+border-radius:15px;
+
+transition:.3s;
+
+}
+
+.timeline-card:hover{
+
+transform:translateX(12px);
+
+}
